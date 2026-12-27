@@ -12,3 +12,4 @@ namespace Assignment_MVC3.Models
         Swimming = 8
     }
 }
+
