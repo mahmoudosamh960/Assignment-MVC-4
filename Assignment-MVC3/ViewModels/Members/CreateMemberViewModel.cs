@@ -29,3 +29,4 @@ namespace Assignment_MVC3.ViewModels.Members
         public string City { get; set; }
     }
 }
+
