@@ -23,3 +23,4 @@ namespace Assignment_MVC3.Models
         public string Status => EndDate > DateTime.Now ? "Active" : "Expired";
     }
 }
+
