@@ -22,3 +22,4 @@ namespace Assignment_MVC3.ViewModels.Plans
         public decimal Price { get; set; }
     }
 }
+

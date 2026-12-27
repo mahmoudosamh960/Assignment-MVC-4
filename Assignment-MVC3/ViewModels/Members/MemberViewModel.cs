@@ -9,3 +9,4 @@ namespace Assignment_MVC3.ViewModels.Members
         public string Gender { get; set; }
     }
 }
+

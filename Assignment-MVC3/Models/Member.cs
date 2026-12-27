@@ -27,3 +27,4 @@ namespace Assignment_MVC3.Models
         public ICollection<Membership> Memberships { get; set; } = new List<Membership>();
     }
 }
+
