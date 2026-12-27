@@ -27,3 +27,4 @@ namespace Assignment_MVC3.Models
         public ICollection<Session> Sessions { get; set; } = new List<Session>();
     }
 }
+
