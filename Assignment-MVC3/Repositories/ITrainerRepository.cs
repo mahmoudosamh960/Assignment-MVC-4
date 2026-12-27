@@ -21,3 +21,4 @@ namespace Assignment_MVC3.Repositories
         bool HasSessions(int trainerId);
     }
 }
+
