@@ -70,3 +70,4 @@ namespace Assignment_MVC3.ViewModels.Trainers
         public string City { get; set; } = null!;
     }
 }
+
