@@ -7,3 +7,4 @@ namespace Assignment_MVC3.Models
         public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
     }
 }
+
