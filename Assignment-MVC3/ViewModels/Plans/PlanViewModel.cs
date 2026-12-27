@@ -10,3 +10,4 @@ namespace Assignment_MVC3.ViewModels.Plans
         public bool IsActive { get; set; }
     }
 }
+
