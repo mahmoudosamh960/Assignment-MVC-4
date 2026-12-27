@@ -76,7 +76,6 @@ namespace Assignment_MVC3.Controllers
         [ValidateAntiForgeryToken]
         public IActionResult ToggleStatus(int id)
         {
-            // Session 04: POST /Plan/ToggleStatus/3
             if (id <= 0)
             {
                 return NotFound();
@@ -96,3 +95,4 @@ namespace Assignment_MVC3.Controllers
         }
     }
 }
+
